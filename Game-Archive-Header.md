@@ -13,7 +13,7 @@ MCM File Lists
     0x04h 4     Game Data file size (decompressed)
 ```
 
-# MCM
+# MCM File
 
 This file contains information about the original data file size and the type of compression used. After doing this step, you would get the actual raw binary data to be read in-game.
 
