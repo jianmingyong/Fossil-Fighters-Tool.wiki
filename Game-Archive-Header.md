@@ -7,6 +7,7 @@ File Header
     0x00h 4     ID "MAR" (0x0052414D)
     0x04h 4     Number of MCM files
     0x08h N*8   MCM File Lists (see below)
+    ....  ....  MCM File Data
 
 MCM File Lists
     0x00h 4     MCM file offset (Offset from MAR+0)
@@ -30,4 +31,5 @@ File Header
     0x12h 2     Padding
     0x14h N*4   Data Chunk offsets (Offset from MCM+0)
     ....  4     End of file (EOF) offset (Offset from MCM+0)
+    ....  ....  MCM Data
 ```
