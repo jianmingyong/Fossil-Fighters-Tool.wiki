@@ -113,6 +113,6 @@ File Header
     0x28h 4     Color Palette File Name Offset (Offset from MPM+0)
     0x2Ch 4     Bitmap File Index
     0x30h 4     Bitmap File Name Offset (Offset from MPM+0)
-    0x34h 4     Unknown
-    0x38h 4     Unknown
+    0x34h 4     Bitmap Index File Index
+    0x38h 4     Bitmap Index File Name
 ```
