@@ -80,7 +80,8 @@ File Header
     0x00h 4     ID "DTX" (0x00585444)
     0x04h 4     Text Offset Count
     0x08h 4     Start Text Offset (Usually 0x0C)
-    0x0Ch 4*N   Text Offset (Each text ends at null (0x00) character)
+    0x0Ch 4*N   Text Offset
+    ....  ....  Text Data (Each text ends at null (0x00) character)
 ```
 
 # MMS
