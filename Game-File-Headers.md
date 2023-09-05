@@ -5,11 +5,11 @@ This file contains information about DLC definition.
 ```text
 File Header
     0x00h 4     ID "ACL" (0x004C4341)
-    0x04h 4     DLC Count
-    0x08h 4     DLC List Offset (Offset from ACL+0)
-    0x0Ch 4*N   DLC Info
+    0x04h 4     DLC Pointer Count
+    0x08h 4     DLC Pointer Address
+    0x0Ch 4*N   DLC Data Address
 
-DLC Info
+DLC Data
     0x00h 2     DLC Index
     0x02h 2     DLC ID
 ```
@@ -79,8 +79,8 @@ This file contains information about text in-game. (Encoded in UTF-8)
 File Header
     0x00h 4     ID "DTX" (0x00585444)
     0x04h 4     Text Pointer Count
-    0x08h 4     Text Pointer Offset (Usually 0x0C)
-    0x0Ch 4*N   Text Data Offset
+    0x08h 4     Text Pointer Address
+    0x0Ch 4*N   Text Data Address
     ....  ....  Text Data (Each text ends at null (0x00) character)
 ```
 
